@@ -1,0 +1,32 @@
+nodes:
+  - name: gpu-node-01
+    gpu: H100
+    driver: "550.54.15"
+    cuda: "12.4"
+    cc_mode: true
+    hypervisor: kvm
+    smi_sample: samples/healthy.csv
+
+  - name: gpu-node-02
+    gpu: H100
+    driver: "550.54.15"
+    cuda: "12.4"
+    cc_mode: false
+    hypervisor: none
+    smi_sample: samples/healthy.csv
+
+  - name: gpu-node-03
+    gpu: H100
+    driver: "550.54.15"
+    cuda: "12.4"
+    cc_mode: true
+    hypervisor: kvm
+    smi_sample: samples/overheating.csv
+
+  - name: gpu-node-04
+    gpu: A100
+    driver: "535.104.05"
+    cuda: "12.2"
+    cc_mode: false
+    hypervisor: none
+    smi_sample: samples/healthy.csv
