@@ -1,0 +1,5 @@
+[
+  {"name": "node01", "gpu": "H100", "driver": "550.54", "cuda": "12.4", "cc_mode": "on",  "hypervisor": "KVM"},
+  {"name": "node02", "gpu": "H100", "driver": "550.54", "cuda": "12.4", "cc_mode": "off", "hypervisor": "KVM"},
+  {"name": "node03", "gpu": "H100", "driver": "535.86", "cuda": "12.2", "cc_mode": "on",  "hypervisor": "Hyper-V"}
+]
